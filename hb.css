@@ -1,0 +1,51 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body{
+    height: 100%;
+    width: 100%;
+}
+
+.main{
+    height: 100%;
+    width: 100%;
+}
+
+.deadpool{
+    font-size: 40px;
+    height: 10rem;
+    background-color:red ;
+    padding: 50px 20px ;
+}
+
+.wolverine{
+    font-size: 40px;
+    height: 10rem;
+    background-color:rgb(234, 255, 0) ;
+    padding: 50px 20px ;
+}
+
+.captain{
+    font-size: 40px;
+    height: 10rem;
+    background-color:rgb(0, 47, 255) ;
+    padding: 50px 20px ;
+}
+
+.hulk{
+    font-size: 40px;
+    height: 10rem;
+    background-color:rgb(30, 255, 0) ;
+    padding: 50px 20px ;
+}
+
+#hoverImage {
+    position: absolute;
+    display: none;
+    pointer-events: none;
+    width: 60px !important;  
+    height: 60px;  
+} 
